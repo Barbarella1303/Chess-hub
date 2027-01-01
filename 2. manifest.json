@@ -1,8 +1,0 @@
-{
-  "name": "Chess Hub",
-  "short_name": "Chess Hub",
-  "start_url": "./index.html",
-  "display": "standalone",
-  "background_color": "#0f131a",
-  "theme_color": "#12161f"
-}
